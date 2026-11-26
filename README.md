@@ -80,6 +80,8 @@ results/human_isoforms/IsoImpact_report.html
 
 Open `IsoImpact_report.html` in a web browser to interactively explore domain visualizations, feature comparisons, and redundancy analysis for the input isoforms.
 
+For each feature, IsoImpact calculates `D = (A - B) / (B + 1e-6)`, where `A` and `B` are the alternative and reference values. It ranks features by `|D|` within each comparison. For plotting, it calculates `L = sign(D) * log10(1 + |D|)` and displays `L / M`, where `M` is the largest `|L|` across all features and comparisons in the analysis. If all calculable changes are zero, the plotted values are zero. Relative changes are unavailable for missing values or a zero denominator. Clicking a feature in the HTML output shows its raw values, relative changes, signed log values, and scaled plotting values.
+
 **[View the interactive MROH7 report](https://hebinyu666.github.io/IsoImpact/)**
 
 **Domains**
