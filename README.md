@@ -38,7 +38,7 @@ IsoImpact implements the following input options:
 -o / --outdir    Directory where output files will be saved. The default is the current directory.
 ```
 
-The isoform IDs (`-i`) must match the supplied GTF file. The GTF file (`-g`) provides isoform, exon, CDS, UTR, gene, and protein ID annotations for the selected isoforms. The protein FASTA file (`-f`) provides the corresponding amino acid sequences. The domain-coordinate file (`-d`) provides the protein-domain annotations used for domain mapping and visualization. For human and mouse analyses, IsoImpact provides pre-built domain-coordinate files under the `data/` directory.
+The isoform IDs (`-i`) must match the supplied GTF file. In the HTML output and plots, the selected canonical transcript is labeled **Canonical isoform**. The remaining transcripts are labeled **Alternative isoform 1**, **Alternative isoform 2**, and so on, in input order. The GTF file (`-g`) provides isoform, exon, CDS, UTR, gene, and protein ID annotations for the selected isoforms. The protein FASTA file (`-f`) provides the corresponding amino acid sequences. The domain-coordinate file (`-d`) provides the protein-domain annotations used for domain mapping and visualization. For human and mouse analyses, IsoImpact provides pre-built domain-coordinate files under the `data/` directory.
 
 These pre-built human and mouse domain-coordinate files were generated from Ensembl release version 110, so the examples for human and mouse below use Ensembl release version 110 GTF and protein FASTA files to ensure consistent isoform IDs, protein IDs, genomic coordinates, and domain annotations. 
 
